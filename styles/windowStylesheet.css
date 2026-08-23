@@ -1,0 +1,339 @@
+:root {
+    --ink-black: #141822;
+    --shadow-black: #14182288;
+    --rosewood: #924f5d;
+    --pink-orchid: #cda2b8;
+    --ivory: #fffded;
+    --honey-bronze: #ecb44e;
+    --walnut: #704214;
+
+        /* CSS HEX */
+    --verdigris: #05ad98ff;
+    --neon-ice: #44bdbd;
+    --jet-black: #25292cff;
+    --white: #ffffffff;
+    --silver: #bbbfbfff;
+    --grey-olive: #878787ff;
+}
+
+
+/* =========================
+   BASIC RESET
+   ========================= */
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    min-height: 100vh;
+    background-color: var(--white);
+    font-family: 'Lucida Console', 'Courier New', monospace;
+}
+
+
+/* =========================
+   WINDOW
+   ========================= */
+
+.window {
+    position: absolute;
+
+    width: 400px;
+    min-height: 250px;
+
+    background-color: var(--white);
+
+    border: 2px solid var(--jet-black);
+    border-radius: 8px;
+
+    box-shadow: 8px 8px 0 var(--shadow-black);
+
+    overflow: hidden;
+}
+
+
+/* =========================
+   WINDOW BAR
+   ========================= */
+
+.window-bar {
+    height: 35px;
+    display: flex;
+    align-items: center;
+    padding: 0 6px;
+    background: var(--verdigris);
+    color: var(--white);
+    cursor: grab;
+    user-select: none;
+}
+
+.window-bar:active {
+    cursor: grabbing;
+}
+
+
+/* =========================
+   WINDOW BUTTONS
+   ========================= */
+
+.window-buttons {
+    display: flex;
+    margin-left: auto;
+    margin-right: 0;
+}
+
+.window-buttons button {
+    width: 35px;
+    height: 35px;
+    padding: 0;
+
+    background: var(--verdigris);
+    border: none;
+    color: var(--jet-black);
+
+    cursor: pointer;
+    font-size: 18px;
+}
+
+.window-buttons button:hover {
+    background-color: var(--neon-ice);
+}
+
+/* =========================
+   WINDOW CONTENT
+   ========================= */
+
+.window-content {
+    padding: 20px;
+
+    overflow-y: auto;
+}
+
+.p {
+    margin-bottom: 20px;
+    
+}
+
+/* =========================
+   INVISIBLE NAV TRIGGER
+   ========================= */
+
+.nav-trigger {
+    position: fixed;
+
+    top: 35px;
+    left: 0;
+
+    width: 55px;
+    height: 55px;
+
+    z-index: 9999;
+}
+
+
+/* =========================
+   BUTTON
+   ========================= */
+
+.side-nav-toggle {
+    position: absolute;
+
+    top: 10px;
+    left: 7px;
+
+    width: 40px;
+    height: 40px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background-color: var(--verdigris);
+    color: var(--white);
+
+    border: 1px solid var(--jet-black);
+    border-radius: 5px;
+
+    cursor: pointer;
+
+    font-size: 18px;
+}
+
+
+/* =========================
+   SIDE PANEL
+   ========================= */
+
+.side-navbar {
+    position: absolute;
+
+    top: 0;
+    left: 0;
+
+    width: 220px;
+    height: calc(100vh - 35px);
+
+    padding: 65px 7px 10px;
+
+    background-color: var(--verdigris);
+
+    border: 2px solid var(--jet-black);
+
+    /* Hidden by default */
+    opacity: 0;
+    visibility: hidden;
+
+    transform: translateX(-100%);
+
+    transition:
+        transform 0.3s ease,
+        opacity 0.2s ease,
+        visibility 0s linear 0.3s;
+}
+
+
+/* =========================
+   SHOW PANEL
+   ========================= */
+
+.nav-trigger:hover .side-navbar {
+    opacity: 1;
+    visibility: visible;
+
+    transform: translateX(0);
+
+    transition:
+        transform 0.3s ease,
+        opacity 0.2s ease,
+        visibility 0s linear 0s;
+}
+
+
+/* =========================
+   MAXIMIZED WINDOW
+   ========================= */
+
+.window.maximized {
+    position: fixed;
+
+    top: 0;
+    left: 0;
+
+    width: 100vw;
+    height: 100vh;
+
+    min-width: 0;
+    min-height: 0;
+
+    margin: 0;
+
+    border-radius: 0;
+    border: 2px solid var(--jet-black);
+
+    box-shadow: none;
+
+    transform: none;
+
+    overflow: visible;
+}
+
+.window.maximized main {
+    padding-left: 75px;
+    padding-right: 30px;
+    padding-top: 30px;
+}
+
+/* =========================
+   MAXIMIZED CONTENT
+   ========================= */
+
+.window.maximized .window-content {
+    height: calc(100vh - 35px);
+
+    overflow-y: auto;
+}
+
+/* =========================
+   NAVIGATION LINKS
+   ========================= */
+
+.side-nav-links li {
+    width: 100%;
+}
+
+.side-nav-links a {
+    width: 100%;
+    min-height: 42px;
+
+    display: flex;
+    align-items: center;
+
+    padding: 8px 10px;
+
+    color: var(--white);
+    text-decoration: none;
+
+    border-radius: 5px;
+
+    transition:
+        color 0.2s ease,
+        background-color 0.2s ease;
+}
+
+
+/* Prevent browser purple visited links */
+
+.side-nav-links a:link {
+    color: var(--white);
+}
+
+.side-nav-links a:visited {
+    color: var(--white);
+}
+
+
+/* Hover */
+
+.side-nav-links a:hover {
+    color: var(--neon-ice);
+
+    background-color: var(--jet-black);
+}
+
+
+/* Active/current page */
+
+.side-nav-links a.active {
+    color: var(--neon-ice);
+}
+
+
+/* Icons */
+
+.side-nav-links a i {
+    width: 30px;
+    min-width: 30px;
+
+    margin-right: 10px;
+
+    color: inherit;
+
+    text-align: center;
+}
+
+
+/* Active icon */
+
+.side-nav-links a.active i {
+    color: inherit;
+}
+
+
+/* Hover icon */
+
+.side-nav-links a:hover i {
+    color: inherit;
+}

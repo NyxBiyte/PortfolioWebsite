@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en"> <!--ko,de-->
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Ameli Siedersleben Portfolio</title>
+        <link rel="stylesheet" href="styles/indexStylesheet.css">
+        <script src="scripts/typingScr.js" defer></script>
+        <script src="scripts/windowScr.js" defer></script>
+        <script src="https://kit.fontawesome.com/b6ac83aa4e.js" crossorigin="anonymous"></script>
+    </head>
+
+    <body>
+        <div class="background"></div>
+        <div>
+            <nav class="navbar">
+                <button data-window="aboutWindow"><i class="fas fa-user"></i></button>
+                <button data-window="educationWindow"><i class="fas fa-graduation-cap"></i></button>
+                <button data-window="experienceWindow"><i class="fas fa-briefcase"></i></button>
+                <button data-window="projectsWindow"><i class="fas fa-code-branch"></i></button>
+                <button data-window="skillsWindow"><i class="fas fa-pen"></i></button>
+                <button data-window="socialsWindow"><i class="fas fa-user-group"></i></button>
+            </nav>
+        </div>
+        <main>
+
+            <div class="window" id="myWindow">
+                <div class="window-bar">
+                    <span>Hello World!</span>
+
+                    <div class="window-buttons">
+                        <button class="maximize-btn" type="button">□</button>
+                        <button class="close-btn" type="button">×</button>
+                    </div>
+                </div>
+                <div class="window-content">
+                    Hi, I'm 
+                    <span id="typing"></span><span class="cursor">|</span>
+                </div>
+            </div>
+            <div class="window" id="aboutWindow" data-page="windows/about.html">
+                <div class="window-bar">
+                    <span><i class="fas fa-user"></i> About</span>
+
+                    <div class="window-buttons">
+                        <button class="maximize-btn" type="button">□</button>
+                        <button class="close-btn" type="button">×</button>
+                    </div>
+                </div>
+                <div class="window-content">
+                    <h3>About Me</h3>
+                    <p>
+                    As an avid reader with dyslexia and a knack for puzzles,
+                    I've grown into a resilient and persistent programmer, 
+                    intent on improving acessability.
+                    Whether it's a dance I want to memorize, a language I'm learning or a bug that needs fixing;
+                    I keep chipping a my challenges.
+                    </p>
+                </div>
+            </div>
+            <div class="window" id="educationWindow" data-page="windows/education.html">
+                <div class="window-bar">
+                    <span><i class="fas fa-graduation-cap"></i> Education</span>
+
+                    <div class="window-buttons">
+                        <button class="maximize-btn" type="button">□</button>
+                        <button class="close-btn" type="button">×</button>
+                    </div>
+                </div>
+                <div class="window-content">
+                    <div>
+                        <h3>HTW Berlin</h3>
+                        <p>
+                            International Media and Computer Science <br>
+                            04/2025 - expected grad. (B.Sc.) 09/2028
+                        </p>
+                    </div>
+                    <div>
+                        <h3>TU Berlin</h3>
+                        <p>
+                            Computer Science<br>
+                            10/2021 - 03/2025
+                        </p>
+                        <p>
+                            MINT Oriaentation Studies<br>
+                            10/2020 - 03/2021
+                        </p>
+                    </div>
+                    <div>
+                        <h3>Bettina von Arnim</h3>
+                        <p>
+                            High School Diploma<br>
+                            09/2012 - 06/2020
+                        </p>
+                        <p>
+                            Student Exchange Program (Namibia)<br>
+                            02/2016 - 05/2016
+                        </p>
+                    </div>
+                </div>
+            </div>
+            <div class="window" id="experienceWindow" data-page="windows/experience.html">
+                <div class="window-bar">
+                    <span><i class="fas fa-briefcase"></i> Experience</span>
+
+                    <div class="window-buttons">
+                        <button class="maximize-btn" type="button">□</button>
+                        <button class="close-btn" type="button">×</button>
+                    </div>
+                </div>
+                <div class="window-content">
+                    <div>
+                        <h3>TUMO Berlin - Coach</h3>
+                        <p>
+                            09/2023 - present
+                        </p>
+                    </div>
+                    <div>
+                        <h3>TU Berlin - Dance Trainer</h3>
+                        <p>
+                            10/2024 - 06/2025
+                        </p>
+                    </div>
+                </div>
+            </div>
+            <div class="window" id="projectsWindow" data-page="windows/projects.html">
+                <div class="window-bar">
+                    <span><i class="fas fa-code-branch"></i> Projects</span>
+
+                    <div class="window-buttons">
+                        <button class="maximize-btn" type="button">□</button>
+                        <button class="close-btn" type="button">×</button>
+                    </div>
+                </div>
+                <div class="window-content">
+                    <div>
+                        <h3>Library</h3>
+                    </div>
+                    <div>
+                        <h3>Game</h3>
+                    </div>
+                    <div>
+                        <h3>HotPlorts</h3>
+                    </div>
+                    <div>
+                        <h3>Crypto</h3>
+                    </div>
+                </div>
+            </div>
+            <div class="window" id="skillsWindow" data-page="windows/skills.html">
+                <div class="window-bar">
+                    <span><i class="fas fa-pen"></i> Skills</span>
+
+                    <div class="window-buttons">
+                        <button class="maximize-btn" type="button">□</button>
+                        <button class="close-btn" type="button">×</button>
+                    </div>
+                </div>
+                <div class="window-content">
+                    <div>
+                        <h3>Coding</h3>
+                    </div>
+                    <div>
+                        <h3>Communication</h3>
+                    </div>
+                    <div>
+                        <h3>Conceptual Thinking</h3>
+                    </div>
+                    <div>
+                        <h3>Web Development</h3>
+                    </div>
+                    <div>
+                        <h3>Design and Editing</h3>
+                    </div>
+                    <div>
+                        <h3>Languages</h3>
+                    </div>
+                </div>
+            </div>
+            <div class="window" id="socialsWindow" data-page="windows/socials.html">
+                <div class="window-bar">
+                    <span><i class="fas fa-user-group"></i> Socials</span>
+
+                    <div class="window-buttons">
+                        <button class="maximize-btn" type="button">□</button>
+                        <button class="close-btn" type="button">×</button>
+                    </div>
+                </div>
+                <div class="window-content">
+                    <div class="socials-buttons">
+                        <button id="email" onclick="window.location.href='mailto:ameli.siedersleben@student.htw-berlin.de'"><i class="fas fa-envelope"></i></button>
+                        <button id="linkedin" onclick="window.location.href='https://www.linkedin.com/in/ameli-siedersleben/'"><i class="fab fa-linkedin"></i></button>
+                        <button id="github" onclick="window.location.href='https://github.com/NyxBiyte'"><i class="fab fa-github"></i></button>
+                        <button id="leetcode" onclick="window.location.href='https://leetcode.com/NyxBiyte/'"><i class="fab fa-leetcode"></i></button> 
+                    </div>  
+                </div>
+            </div>
+        </main>
+        
+    </body>
+</html>

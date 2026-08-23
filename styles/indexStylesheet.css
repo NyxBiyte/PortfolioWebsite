@@ -1,0 +1,276 @@
+:root{
+    /* CSS HEX */
+--ink-black: #141822ff;
+--shadow-black: #14182288;
+--rosewood: #924f5dff;
+--pink-orchid: #cda2b8ff;
+--ivory: #fffdedff;
+--honey-bronze: #ecb44eff;
+--walnut: #704214ff;
+
+
+/* CSS HEX */
+--soft-linen: #f4f4ecff;
+--vanilla-custard: #fae7a6ff;
+--light-blue: #b7dde1ff;
+--light-caramel: #f8b56bff;
+--faded-copper: #b6835bff;
+--pacific-blue: #78aeb9ff;
+--tangerine-dream: #f2956bff;
+--twilight-indigo: #2f3b6bff;
+--blue-slate: #5f718cff;
+--frozen-water: #d1fcfdff;
+
+
+/* CSS HEX */
+--jet-black: #2a303fff;
+--charcoal-blue: #394151ff;
+--lobster-pink: #c1616bff;
+--muted-olive: #a5bf8cff;
+--apricot-cream: #eccc8cff;
+--steel-blue: #82a3c3ff;
+--lilac: #b58eaeff;
+--sky-blue-light: #88c1d0ff;
+--platinum: #e7ebf0ff;
+
+/* CSS HEX */
+--prussian-blue: #001f3dff;
+--charcoal-blue: #3b4454ff;
+--toasted-almond: #ed985fff;
+--petal-rouge: #e57b8eff;
+--muted-olive: #a5bf8cff;
+--apricot-cream: #eed096ff;
+--sky-blue-light: #88c1d0ff;
+--alabaster-grey: #e6e6e6ff;
+
+    /* CSS HEX */
+    --verdigris: #05ad98ff;
+    --neon-ice: #44bdbd;
+    --jet-black: #25292cff;
+    --white: #ffffffff;
+    --silver: #bbbfbfff;
+    --grey-olive: #878787ff;
+    }
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Lucida Console', 'Courier New', monospace;
+}
+
+body {
+    min-height: 100vh;
+    position: relative;
+}
+
+.background {
+    position: fixed;
+    inset: 0;
+
+    width: 100%;
+    height: 100%;
+
+    background-image: url("../pictures/Background2.png");
+    background-size: cover;
+    background-position: center;
+
+    filter: blur(3px) grayscale(50%);
+}
+
+.background.no-effects {
+    filter: blur(0) grayscale(0);
+}
+
+.cursor {
+    animation: blink 1s infinite;
+}
+
+#typing{
+    font-weight: bold;
+}
+
+@keyframes blink {
+    0%, 50%, 100% { opacity: 1; }
+    25%, 75% { opacity: 0; }
+}
+
+.navbar {
+    position: fixed;
+    top: auto;
+    left: 10px;
+    bottom: 10px;
+
+    display: flex;
+    gap: 10px;
+    flex-direction: row;
+}
+
+.navbar button {
+    background: var(--verdigris);
+    color: var(--white);
+    border: none;
+    padding: 10px 20px;
+    margin: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    border-radius: 5px;
+}
+
+
+
+
+.main {
+    display: flex;
+    width: 100%;
+    height: 100vh;
+    overflow: hidden;
+}
+
+.window {
+    position: absolute;
+    width: 400px;
+    background: var(--white);
+    border: 2px solid var(--jet-black);
+    border-radius: 5px;
+    box-shadow: 8px 8px 0 var(--shadow-black);
+}
+
+.window-bar {
+    height: 35px;
+    display: flex;
+    align-items: center;
+    padding: 0 6px;
+    background: var(--verdigris);
+    color: var(--white);
+    cursor: grab;
+    user-select: none;
+}
+
+.window-buttons {
+    display: flex;
+    margin-left: auto;
+    margin-right: 0;
+}
+
+.window-buttons button {
+    width: 35px;
+    height: 35px;
+    padding: 0;
+
+    background: var(--verdigris);
+    border: none;
+    color: var(--jet-black);
+
+    cursor: pointer;
+    font-size: 18px;
+}
+
+.window-buttons button:hover {
+    background: var(--neon-ice);
+}
+
+.window-content {
+    padding: 20px;
+}
+
+/* init Window positions */
+
+/* Welcome window */
+#myWindow {
+    top: 5vh;
+    left: 31vw;
+    width: 500px;
+}
+
+/* About */
+#aboutWindow {
+    top: 9vh;
+    left: 6vw;
+}
+
+/* Skills */
+#skillsWindow {
+    top: 11vh;
+    left: 67vw;
+}
+
+/* Education */
+#educationWindow {
+    top: 45vh;
+    left: 3vw;
+}
+
+/* Projects */
+#projectsWindow {
+    top: 28vh;
+    left: 37vw;
+}
+
+/* Socials */
+#socialsWindow {
+    top: 71vh;
+    left: 32vw;
+}
+
+/* Experience */
+#experienceWindow {
+    top: 70vh;
+    left: 69vw;
+}
+
+/* MAXIMIZED WINDOW */
+
+.window.maximized {
+    position: fixed;
+    top: 0;
+    left: 0;
+    transform: none;
+
+    width: 100%;
+    height: 100%;
+
+    box-sizing: border-box;
+
+    margin: 0;
+    box-shadow: none;
+}
+
+.window.maximized .window-content {
+    height: calc(100% - 35px);
+    box-sizing: border-box;
+    overflow: auto;
+}
+
+.socials-buttons {
+    display: flex;
+    justify-content: space-around;
+    width: 100%;
+}
+.socials-buttons button {
+    width: 40px;
+    height: 40px;
+    border: none;
+    background: var(--verdigris);
+    color: var(--white);
+    font-size: 20px;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+@media screen and (max-width: 600px) {
+    .window {
+        width: 100%;
+        height: 100%;
+        top: 0;
+        left: 0;
+        transform: none;
+        box-shadow: none;
+    }
+
+    .window-content {
+        height: calc(100% - 35px);
+        box-sizing: border-box;
+        overflow: auto;
+    }
+}
