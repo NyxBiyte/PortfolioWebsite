@@ -246,6 +246,12 @@ body {
     padding-top: 30px;
 }
 
+.window.maximized main {
+    height: calc(100vh - 35px);
+    overflow-y: auto;
+    padding-bottom: 60px;
+}
+
 /* =========================
    MAXIMIZED CONTENT
    ========================= */
@@ -337,3 +343,229 @@ body {
 .side-nav-links a:hover i {
     color: inherit;
 }
+
+
+/* Skills page */
+
+
+
+.Skills {
+    max-width: 800px;
+    color: var(--ink-black);
+    line-height: 1.6;
+}
+
+.Skills h1 {
+    font-size: 2rem;
+    margin-bottom: 2rem;
+}
+
+.Skills h3 {
+    font-size: 1.5rem;
+    margin-bottom: 1rem;
+    padding-bottom: 0.5rem;
+    border-bottom: 2px solid var(--verdigris);
+}
+
+.Skills  section {
+    margin-bottom: 3rem;
+}
+
+.Skills ul {
+    list-style-type: none;
+    padding-left: 0;
+}
+
+/* Technical skills list */
+
+.Skills dl {
+    display: grid;
+    grid-template-columns: 14rem 1fr;
+    gap: 1rem;
+}
+
+.Skills dt,
+.Skills dd {
+    padding: 0.8rem 0;
+    border-bottom: 1px solid var(--silver);
+}
+
+.Skills dt {
+    font-weight: bold;
+}
+
+.Skills dd {
+    margin: 0;
+}
+
+/* skills list */
+
+.skills-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+}
+
+.skills-list li {
+    padding: 0.3rem 0.6rem;
+    background-color: var(--white);
+    color: var(--ink-black);
+    border: 1px solid var(--jet-black);
+    border-radius: 5px;
+    box-shadow: 2px 2px 0 var(--shadow-black);
+    font-size: 0.9rem;
+}
+
+/* Soft skills list */
+
+.soft-skills-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 0.5rem;
+}
+
+.soft-skills-list li {
+    padding: 0.3rem 0.6rem;
+    background-color: var(--white);
+    color: var(--ink-black);
+    border: 1px solid var(--jet-black);
+    border-radius: 5px;
+    box-shadow: 2px 2px 0 var(--shadow-black);
+    font-size: 0.8rem;
+}
+
+.soft-skills-list strong {
+    display: block;
+    font-size: 0.9rem;
+}
+
+/* Languages list */
+
+.languages-list {
+    max-width: 30rem;
+}
+
+.languages-list li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1rem;
+    padding: 0.6rem 0;
+    border-bottom: 1px solid var(--silver);
+}
+
+.languages-list li:first-child {
+    border-top: 1px solid var(--silver);
+}
+
+.level {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+
+    font-size: 0.9rem;
+    text-align: right;
+}
+
+.dots {
+    display: inline-flex;
+    gap: 4px;
+}
+
+.dots i {
+    width: 1rem;
+    height: 1rem;
+
+    border: 1px solid var(--jet-black);
+    background-color: var(--white);
+    border-radius: 50%;
+
+    background-color: var(--silver);
+}
+
+.dots i.on {
+    background-color: var(--verdigris);
+}
+
+/* currently exploring section */
+
+.Skills section:last-child {
+    padding: 1.1rem 1.3rem;
+
+    background-color: var(--ivory);
+
+    border: 2px dashed var(--jet-black);
+    border-radius: 8px;
+}
+
+.Skills section:last-child h3 {
+    border-bottom: none;
+    padding-bottom: 0;
+}
+
+.Skills section:last-child p {
+    margin-top: 1rem;
+    font-size: 0.92rem;
+}
+
+/* about page */
+
+.about {
+    max-width: 800px;
+    color: var(--ink-black);
+    line-height: 1.6;
+}
+
+.about h1 {
+    font-size: 2rem;
+    margin-bottom: 2rem;
+}
+
+.about h2 {
+    font-size: 1.5rem;
+    margin-bottom: 1rem;
+    padding-bottom: 0.5rem;
+    border-bottom: 2px solid var(--verdigris);
+}
+
+.about section {
+    margin-bottom: 3rem;
+}
+
+.abount p {
+    max-width: 600px;
+}
+
+/* interests section */
+
+.interests-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.6rem;
+    list-style: none;
+}
+
+.interests-list li {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+
+    padding: 0.25rem 0.8rem;
+
+    background-color: var(--white);
+    color: var(--jet-black);
+
+    border: 2px solid var(--jet-black);
+    border-radius: 5px;
+
+    box-shadow: 2px 2px 0 var(--shadow-black);
+
+    font-size: 0.9rem;
+}
+
+.interests-list li i {
+    width: 1rem;
+    text-align: center;
+    color: var(--verdigris);
+}
+

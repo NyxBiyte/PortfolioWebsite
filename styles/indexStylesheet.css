@@ -185,20 +185,14 @@ body {
 
 /* About */
 #aboutWindow {
-    top: 9vh;
+    top: 39vh;
     left: 6vw;
 }
 
 /* Skills */
 #skillsWindow {
-    top: 11vh;
+    top: 37vh;
     left: 67vw;
-}
-
-/* Education */
-#educationWindow {
-    top: 45vh;
-    left: 3vw;
 }
 
 /* Projects */
@@ -211,12 +205,6 @@ body {
 #socialsWindow {
     top: 71vh;
     left: 32vw;
-}
-
-/* Experience */
-#experienceWindow {
-    top: 70vh;
-    left: 69vw;
 }
 
 /* MAXIMIZED WINDOW */

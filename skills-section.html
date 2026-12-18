@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Skills</title>
+<style>
+  /* Farben als Variablen: einfach an dein Portfolio anpassen */
+  :root {
+    --bg: #ffffff;
+    --text: #1d2330;
+    --muted: #5a6375;
+    --line: #d9dde6;
+    --chip-bg: #eef1f7;
+    --accent: #2f4fd1;
+    --accent-bg: #e6ebff;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #14171f;
+      --text: #e8ebf3;
+      --muted: #a3abbd;
+      --line: #2e3442;
+      --chip-bg: #222736;
+      --accent: #9db0ff;
+      --accent-bg: #232c52;
+    }
+  }
+
+  body { margin: 0; background: var(--bg); color: var(--text);
+         font-family: system-ui, -apple-system, "Segoe UI", sans-serif; line-height: 1.55; }
+
+  .skills { max-width: 860px; margin: 0 auto; padding: 3rem 1.25rem; }
+  .skills h2 { font-size: 2rem; margin: 0 0 2rem; }
+  .skills h3 { font-size: 1.15rem; margin: 0 0 1rem; }
+  .skills section + section { margin-top: 3rem; }
+
+  /* Technical skills: Gruppenname links, Chips rechts */
+  .skill-groups { margin: 0; display: grid; gap: 0; }
+  .skill-group { display: grid; grid-template-columns: 10rem 1fr; gap: .5rem 1.5rem;
+                 padding: .9rem 0; border-top: 1px solid var(--line); }
+  .skill-group:last-child { border-bottom: 1px solid var(--line); }
+  .skill-group dt { font-weight: 600; }
+  .skill-group dd { margin: 0; }
+
+  .chips { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: .4rem; }
+  .chips li { background: var(--chip-bg); border-radius: 999px; padding: .2rem .75rem; font-size: .92rem; }
+
+  /* Soft skills: kurze Aussagen mit Beleg */
+  .soft { list-style: none; margin: 0; padding: 0; display: grid; gap: 1rem;
+          grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); }
+  .soft li { border-left: 3px solid var(--accent); padding-left: .9rem; }
+  .soft strong { display: block; }
+  .soft span { color: var(--muted); font-size: .95rem; }
+
+  /* Languages: Name, Niveau als Text + Punkte */
+  .langs { list-style: none; margin: 0; padding: 0; max-width: 28rem; }
+  .langs li { display: flex; justify-content: space-between; align-items: center; gap: 1rem;
+              padding: .6rem 0; border-top: 1px solid var(--line); }
+  .langs li:last-child { border-bottom: 1px solid var(--line); }
+  .level { display: flex; align-items: center; gap: .6rem; color: var(--muted); font-size: .92rem; }
+  .dots { display: inline-flex; gap: 3px; }
+  .dots i { width: 9px; height: 9px; border-radius: 50%; background: var(--line); }
+  .dots i.on { background: var(--accent); }
+
+  /* Currently learning: hebt sich bewusst ab */
+  .learning { background: var(--accent-bg); border-radius: 10px; padding: 1.25rem 1.5rem; }
+  .learning p { margin: 1rem 0 0; color: var(--text); }
+
+  @media (max-width: 560px) {
+    .skill-group { grid-template-columns: 1fr; }
+  }
+</style>
+</head>
+<body>
+
+<div class="skills" id="skills">
+  <h2>Skills</h2>
+
+  <section aria-labelledby="tech-title">
+    <h3 id="tech-title">Technical skills</h3>
+    <dl class="skill-groups">
+      <div class="skill-group">
+        <dt>Programming</dt>
+        <dd><ul class="chips"><li>Python</li><li>Java</li><li>C++</li><li>SQL</li></ul></dd>
+      </div>
+      <div class="skill-group">
+        <dt>Web</dt>
+        <dd><ul class="chips"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>Node.js</li><li>Django</li></ul></dd>
+      </div>
+      <div class="skill-group">
+        <dt>Libraries &amp; engines</dt>
+        <dd><ul class="chips"><li>NumPy</li><li>Pygame</li><li>Unity</li></ul></dd>
+      </div>
+      <div class="skill-group">
+        <dt>Design &amp; media</dt>
+        <dd><ul class="chips"><li>Figma</li><li>Canva</li><li>Maya</li><li>DaVinci Resolve</li></ul></dd>
+      </div>
+      <div class="skill-group">
+        <dt>Collaboration</dt>
+        <dd><ul class="chips"><li>GitHub</li><li>GitLab</li><li>Miro</li><li>Google Workspace</li><li>Microsoft Office</li></ul></dd>
+      </div>
+      <div class="skill-group">
+        <dt>IDEs</dt>
+        <dd><ul class="chips"><li>VS Code</li><li>JetBrains</li><li>Eclipse</li></ul></dd>
+      </div>
+      <div class="skill-group">
+        <dt>Systems</dt>
+        <dd><ul class="chips"><li>Windows</li><li>Linux</li><li>macOS</li></ul></dd>
+      </div>
+      <div class="skill-group">
+        <dt>Methods</dt>
+        <dd><ul class="chips"><li>Agile</li><li>Scrum</li><li>ER modeling</li></ul></dd>
+      </div>
+    </dl>
+  </section>
+
+  <section aria-labelledby="soft-title">
+    <h3 id="soft-title">Soft skills</h3>
+    <!-- Tipp: Ersetze die Beispiele durch echte Belege aus deinen Projekten -->
+    <ul class="soft">
+      <li><strong>Teamwork</strong><span>Example: Scrum team of 4 in the university game project.</span></li>
+      <li><strong>Problem solving</strong><span>Example: debugged a performance issue in my Unity prototype.</span></li>
+      <li><strong>Learning fast</strong><span>Example: picked up Django for a course project in two weeks.</span></li>
+      <li><strong>Initiative</strong><span>Example: organised the group's sprint planning in Miro.</span></li>
+    </ul>
+  </section>
+
+  <section aria-labelledby="lang-title">
+    <h3 id="lang-title">Languages</h3>
+    <ul class="langs">
+      <li>German
+        <span class="level">Native
+          <span class="dots" role="img" aria-label="5 of 5"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></span>
+        </span></li>
+      <li>English
+        <span class="level">Full professional
+          <span class="dots" role="img" aria-label="4 of 5"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></span>
+        </span></li>
+      <li>Korean
+        <span class="level">Intermediate
+          <span class="dots" role="img" aria-label="3 of 5"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i></span>
+        </span></li>
+      <li>Latin
+        <span class="level">Certificate (advanced)
+          <span class="dots" role="img" aria-label="4 of 5"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></span>
+        </span></li>
+    </ul>
+  </section>
+
+  <section class="learning" aria-labelledby="learn-title">
+    <h3 id="learn-title">Currently learning</h3>
+    <ul class="chips">
+      <li>Kotlin</li><li>PyTorch</li><li>Unity</li>
+    </ul>
+    <p>My interests: machine learning, game development, data structures and accessible, inclusive interfaces.</p>
+  </section>
+</div>
+
+</body>
+</html>
